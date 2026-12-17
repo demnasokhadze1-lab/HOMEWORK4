@@ -4,6 +4,7 @@
     {
         static void Main(string[] args)
         {
+            #region #1
             Console.WriteLine("input: ");
             var number = Convert.ToDecimal(Console.ReadLine());
 
@@ -14,8 +15,12 @@
             else
             {
                 Console.WriteLine("output: no");
-            }
 
+            }
+            #endregion
+
+
+            #region #2
             Console.WriteLine("a =  ");
             var a = Convert.ToDecimal(Console.ReadLine());
             Console.WriteLine("b =  ");
@@ -71,11 +76,9 @@
             {
                 Console.WriteLine("wrong input");
             }
+            #endregion
 
-
-
-
-
+            #region #3
             Console.WriteLine("x =  ");
             var x = Convert.ToDecimal(Console.ReadLine());
             Console.WriteLine("y =  ");
@@ -91,6 +94,10 @@
                 Console.WriteLine(newY);
 
             }
+
+            #endregion
+
+            #region #4
             Console.WriteLine("input: ");
             var n = Convert.ToDecimal(Console.ReadLine());
             for (int i = 0; i <= 9; i++)
@@ -99,7 +106,9 @@
                 Console.WriteLine("n * " + i + "=" + namravli);
             }
 
+            #endregion
 
+            #region #5
             Console.WriteLine("input: ");
             var number1 = Convert.ToDecimal(Console.ReadLine());
             var number2 = 2;
@@ -113,8 +122,9 @@
                 number2++;
             }
 
-        }
+            #endregion
 
+
+        }
     }
 }
-
